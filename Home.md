@@ -1,3 +1,4 @@
+# Machine Learning
 ## Basics of Machine Learning
 - **Introduction to Machine Learning**: [MIT's OpenCourseWare offers a detailed introduction](https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/) covering the principles, algorithms, and applications of machine learning.
 - **Types of Machine Learning**: [Overview of different types of machine learning](https://www.geeksforgeeks.org/an-introduction-to-machine-learning/)—supervised, unsupervised, and reinforcement learning.
