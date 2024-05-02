@@ -1,4 +1,3 @@
-### About Shrikant
 
 👋 Hi, I'm Shrikant! With over 15+ years of experience in data warehousing and Big Data technologies, I specialize in Requirement Analysis, Lifecycle Management, and Design Definition. My deep expertise spans across BFSI (Cards and Payments), Insurance, and Media-Entertainment sectors.
 
